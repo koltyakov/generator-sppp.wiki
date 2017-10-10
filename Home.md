@@ -109,7 +109,7 @@ A variety of options can be configured in `./config/app.json`. [See more](https:
 
 ## Build tasks
 
-[Lists of tasks](https://github.com/koltyakov/sp-build-tasks/wiki/Tasks).
+[List of tasks](https://github.com/koltyakov/sp-build-tasks/wiki/Tasks).
 
 Popular tasks:
 
