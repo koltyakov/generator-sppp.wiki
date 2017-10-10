@@ -14,7 +14,7 @@
 
 ### Install Node.js
 
-Check if installed:
+Check installation:
 
 ```bash
 node -v
