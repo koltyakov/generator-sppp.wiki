@@ -93,15 +93,15 @@ The default entry style is `./src/styles/index.scss`. [Can be redefined].
 
 ### Webparts
 
-`./src/webparts` CEWP in [.hbs](http://handlebarsjs.com/)(compiled to .html) format can be written here.
+`./src/webparts` CEWP in [.hbs](http://handlebarsjs.com/) (compiled to .html) format can be written here.
 
 ### Masterpages
 
-`./src/masterpage` MasterPage in [.hbs](http://handlebarsjs.com/)(compiled to .html) fromat can be developed here.
+`./src/masterpage` MasterPage in [.hbs](http://handlebarsjs.com/) (compiled to .html) fromat can be developed here.
 
 ### Layouts
 
-`./src/masterpage/layouts` publishing pages layouts in [.hbs](http://handlebarsjs.com/)(compiled to .html) fromat can be developed here.
+`./src/masterpage/layouts` publishing pages layouts in [.hbs](http://handlebarsjs.com/) (compiled to .html) fromat can be developed here.
 
 ## Build configuration
 
